@@ -1,0 +1,17 @@
+# --- Core Computer Vision & AI ---
+ultralytics         # Library resmi untuk semua model YOLO (termasuk v8 & v11)
+opencv-python       # Manipulasi gambar dan video
+numpy               # Komputasi matriks numerik
+pandas              # Manipulasi data tabular (opsional untuk analisis)
+matplotlib          # Visualisasi grafik dan metrik
+
+# --- Data Acquisition & Environment ---
+kaggle              # API untuk unduh C2A dataset
+roboflow            # API untuk unduh HERIDAL dataset
+zenodo-get          # Script untuk unduh KakumaAerial dataset
+python-dotenv       # Manajemen API Key (.env) yang aman
+
+# --- Jupyter & Utilities ---
+jupyter             # Menjalankan file .ipynb
+ipykernel           # Kernel Jupyter untuk virtual environment
+tqdm                # Progress bar di terminal
